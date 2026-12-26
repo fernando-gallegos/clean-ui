@@ -20,7 +20,7 @@ Apply these while you build, not as a final touch-up. They work with any technol
 
 ## Before you deliver
 
-Look at the real screen (screenshot or browser), also narrow and while loading. Go through the ten and fix what fails. Don't explain the rules to the user or list them: deliver the result.
+Look at the real screen (screenshot or browser), also narrow and while loading. Go through the ten and fix what fails. Don't explain the rules to the user or list them: deliver the result. Say which real data you removed, if any, so the user can ask for it back.
 
 ---
 Based on ideas by [gokhan (@gkurttech)](https://x.com/gkurttech/status/2136014514784989589) and [grant (@gwevans6)](https://x.com/gwevans6/status/2135441238375489556), in my own words.
