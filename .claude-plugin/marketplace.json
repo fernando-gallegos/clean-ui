@@ -1,0 +1,8 @@
+{
+  "name": "clean-ui",
+  "owner": { "name": "Fernando Gallegos" },
+  "description": "Ten rules that keep an interface from looking AI-made",
+  "plugins": [
+    { "name": "clean-ui", "source": "./", "description": "Ten rules that keep an interface from looking AI-made" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "clean-ui",
+  "version": "1.0.0",
+  "description": "Ten rules that keep an interface from looking AI-made",
+  "author": { "name": "Fernando Gallegos" },
+  "repository": "https://github.com/fernando-gallegos/clean-ui",
+  "license": "MIT"
+}
